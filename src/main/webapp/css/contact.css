@@ -1,0 +1,17 @@
+.form-card h2 {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.contact-details {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #e0dbd3;
+}
+
+.contact-details p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}

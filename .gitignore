@@ -1,0 +1,15 @@
+# NetBeans build output
+/target/
+/build/
+/dist/
+/nbproject/private/
+
+# Compiled class files
+*.class
+
+# Packaged WAR
+*.war
+
+# IDE files
+.nb-gradle/
+nbactions.xml
